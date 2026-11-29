@@ -1,12 +1,13 @@
+
 dbt_sales_analytics: # <-- Имя профиля должно совпадать с profile в dbt_project.yml
   target: dev
   outputs:
     dev:
       type: clickhouse
       schema: default
-      host: ip6vy6iewk.germanywestcentral.azure.clickhouse.cloud
-      port: 8443
-      user: default
-      password: nZ86SdKJ4nE.1
+      host: "{{ env_var('CLICKHOUSE_HOST') }}"
+      port: "{{ env_var('CLICKHOUSE_PORT') }}"
+      user: "{{ env_var('CLICKHOUSE_USER') }}"
+      password: "{{ env_var('CLICKHOUSE_PASSWORD') }}"
       secure: True
       verify: True
