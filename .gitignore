@@ -9,7 +9,7 @@ dbt_sales_analytics/target/
 dbt_sales_analytics/dbt_packages/
 logs/
 dbt_sales_analytics/logs/
-dbt_sales_analytics/profiles.yml
+dbt_sales_analytics/profiles.ymlg
 
 # IDE / OS specific
 .vscode/
